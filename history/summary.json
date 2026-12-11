@@ -192,7 +192,7 @@
     "status": "up",
     "uptime": "99.22%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "85.94%",
+    "uptimeWeek": "87.49%",
     "uptimeMonth": "87.72%",
     "uptimeYear": "96.00%",
     "time": 1744,
@@ -319,11 +319,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "zl-4-gq-repeater",
     "status": "down",
-    "uptime": "98.87%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
+    "uptime": "98.86%",
+    "uptimeDay": "89.12%",
+    "uptimeWeek": "98.45%",
     "uptimeMonth": "97.63%",
-    "uptimeYear": "95.54%",
+    "uptimeYear": "95.52%",
     "time": 4221,
     "timeDay": 3927,
     "timeWeek": 2475,
@@ -416,7 +416,7 @@
       "2026-11-11": 477,
       "2026-11-19": 698,
       "2026-11-20": 73,
-      "2026-12-11": 1
+      "2026-12-11": 157
     }
   }
 ]
