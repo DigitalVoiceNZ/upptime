@@ -1,7 +1,7 @@
 url: http://dmrplus.arec.info/ipsc
-status: up
-code: 200
-responseTime: 1247
-lastUpdated: 2026-12-26T02:46:07.144Z
+status: down
+code: 504
+responseTime: 10903
+lastUpdated: 2026-12-26T22:32:43.713Z
 startTime: 2021-01-08T07:52:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
