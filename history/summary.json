@@ -13,7 +13,7 @@
     "time": 1730,
     "timeDay": 1848,
     "timeWeek": 1657,
-    "timeMonth": 1733,
+    "timeMonth": 1744,
     "timeYear": 1708,
     "dailyMinutesDown": {
       "2026-02-13": 61,
@@ -55,7 +55,7 @@
     "time": 1321,
     "timeDay": 2037,
     "timeWeek": 1245,
-    "timeMonth": 1235,
+    "timeMonth": 1241,
     "timeYear": 1354,
     "dailyMinutesDown": {
       "2026-02-12": 37,
@@ -98,7 +98,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/xlx327.from-ak.com.ico",
     "slug": "xlx-327",
     "status": "up",
-    "uptime": "88.76%",
+    "uptime": "88.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -106,7 +106,7 @@
     "time": 450,
     "timeDay": 387,
     "timeWeek": 370,
-    "timeMonth": 297,
+    "timeMonth": 304,
     "timeYear": 492,
     "dailyMinutesDown": {
       "2026-03-29": 24
@@ -126,7 +126,7 @@
     "time": 937,
     "timeDay": 722,
     "timeWeek": 591,
-    "timeMonth": 839,
+    "timeMonth": 836,
     "timeYear": 940,
     "dailyMinutesDown": {
       "2026-03-06": 42,
@@ -172,7 +172,7 @@
     "time": 1698,
     "timeDay": 1526,
     "timeWeek": 1250,
-    "timeMonth": 1673,
+    "timeMonth": 1656,
     "timeYear": 1801,
     "dailyMinutesDown": {
       "2026-03-30": 32,
@@ -194,7 +194,7 @@
     "time": 1804,
     "timeDay": 5806,
     "timeWeek": 3887,
-    "timeMonth": 1920,
+    "timeMonth": 1947,
     "timeYear": 2086,
     "dailyMinutesDown": {
       "2026-01-04": 69,
@@ -254,12 +254,12 @@
     "uptime": "97.94%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "64.34%",
-    "uptimeYear": "96.51%",
+    "uptimeMonth": "64.02%",
+    "uptimeYear": "96.49%",
     "time": 1520,
     "timeDay": 0,
     "timeWeek": 0,
-    "timeMonth": 1682,
+    "timeMonth": 1689,
     "timeYear": 1553,
     "dailyMinutesDown": {
       "2026-02-13": 60,
@@ -286,7 +286,7 @@
       "2026-09-25": 119,
       "2026-10-14": 633,
       "2026-11-19": 409,
-      "2026-12-31": 207,
+      "2026-12-31": 348,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -314,7 +314,7 @@
     "time": 859,
     "timeDay": 509,
     "timeWeek": 545,
-    "timeMonth": 771,
+    "timeMonth": 769,
     "timeYear": 878,
     "dailyMinutesDown": {
       "2026-10-14": 633
@@ -334,7 +334,7 @@
     "time": 4094,
     "timeDay": 2041,
     "timeWeek": 1831,
-    "timeMonth": 2224,
+    "timeMonth": 2211,
     "timeYear": 3844,
     "dailyMinutesDown": {
       "2026-03-08": 44,
